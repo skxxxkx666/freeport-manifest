@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "manifest": "FP-20261218-01",
   "status": "tested",
-  "testedAt": "2026-12-17T23:41:22.750Z",
+  "testedAt": "2026-12-18T15:05:38.417Z",
   "thresholds": {
     "minimumHealthy": 10,
     "minimumRatio": 0.1
@@ -13,22 +13,23 @@
     "maximumLatencyMs": 2500
   },
   "summary": {
-    "candidateCount": 102,
-    "healthyCount": 95,
-    "failedCount": 7,
-    "publishedCount": 95,
-    "aliveRatio": 0.9313725490196079,
+    "candidateCount": 100,
+    "healthyCount": 90,
+    "failedCount": 10,
+    "publishedCount": 90,
+    "aliveRatio": 0.9,
     "latencyMs": {
-      "min": 34,
-      "median": 183,
-      "p95": 233,
-      "max": 240
+      "min": 17,
+      "median": 144,
+      "p95": 227,
+      "max": 613
     },
     "failureReasons": {
-      "other": 7
+      "other": 9,
+      "timeout": 1
     },
     "regionDetection": {
-      "detectedCount": 95,
+      "detectedCount": 90,
       "fallbackCount": 0,
       "otherCount": 0,
       "mismatchCount": 10
@@ -46,13 +47,13 @@
     {
       "id": "v2nodes-sg",
       "status": "ok",
-      "nodeCount": 13,
+      "nodeCount": 12,
       "proxyCount": 0,
-      "discoveredNodeCount": 13,
+      "discoveredNodeCount": 12,
       "discoveredProxyCount": 0,
       "maxItems": 20,
       "region": "SG",
-      "detailTotal": 13,
+      "detailTotal": 12,
       "detailFailures": 0
     },
     {
@@ -61,7 +62,7 @@
       "nodeCount": 0,
       "proxyCount": 80,
       "discoveredNodeCount": 0,
-      "discoveredProxyCount": 1154,
+      "discoveredProxyCount": 1278,
       "maxItems": 80,
       "license": "MIT"
     },
@@ -104,7 +105,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 106
+      "delayMs": 145
     },
     {
       "id": "30abaa59d80f5033fdff",
@@ -117,7 +118,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 105
+      "delayMs": 142
     },
     {
       "id": "ee056caf22271afc1d57",
@@ -130,7 +131,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 106
+      "delayMs": 486
     },
     {
       "id": "3865b886e06d2214458c",
@@ -143,7 +144,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 108
+      "delayMs": 144
     },
     {
       "id": "7366371f54094c949e0b",
@@ -156,7 +157,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 108
+      "delayMs": 134
     },
     {
       "id": "4df1a1c1c770948fe36d",
@@ -169,7 +170,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 105
+      "delayMs": 143
     },
     {
       "id": "8ed7cbd383e9abe5e8bb",
@@ -182,7 +183,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 109
+      "delayMs": 142
     },
     {
       "id": "0e47c92ae26fb2b10cd5",
@@ -195,7 +196,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 106
+      "delayMs": 147
     },
     {
       "id": "7fe42383878572c9619e",
@@ -208,7 +209,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 109
+      "delayMs": 170
     },
     {
       "id": "463d6dab83cedcfd0513",
@@ -221,7 +222,7 @@
       "regionConfidence": "high",
       "regionMismatch": true,
       "alive": true,
-      "delayMs": 107
+      "delayMs": 142
     },
     {
       "id": "032648df24a0db4aa75c",
@@ -236,6 +237,18 @@
       "reason": "other"
     },
     {
+      "id": "763fc06353fba876f260",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 136
+    },
+    {
       "id": "a2c4ef0342d5a44fb38e",
       "type": "ss",
       "sourceIds": [
@@ -245,31 +258,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "44e11c587968da0e892f",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "KR",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 188
-    },
-    {
-      "id": "6d2cb7791cbdaf480de1",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "AU",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 227
+      "delayMs": 147
     },
     {
       "id": "9b42fc0db164dc5c2a68",
@@ -281,10 +270,22 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 182
+      "delayMs": 162
     },
     {
-      "id": "23da95d0e5b5a0378e4b",
+      "id": "9a2d29d551f4c5b9b595",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "HK",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 192
+    },
+    {
+      "id": "ec23c2070afea5f623c8",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -293,10 +294,71 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 231
+      "delayMs": 213
     },
     {
-      "id": "b1f2236a58ed8a56cf64",
+      "id": "0a4d92c68cf0c189e0fe",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified",
+        "v2nodes-sg"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 204
+    },
+    {
+      "id": "fa0c1e6425d56b84287e",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "KR",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 164
+    },
+    {
+      "id": "47f190d0ab419633207f",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 207
+    },
+    {
+      "id": "44e11c587968da0e892f",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "KR",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 161
+    },
+    {
+      "id": "6d2cb7791cbdaf480de1",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "AU",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 216
+    },
+    {
+      "id": "e2f7fa5382f73b7ef6b0",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -305,10 +367,13 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 76
+      "delayMs": 42,
+      "speedMbps": 5.997,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
     },
     {
-      "id": "dd59772c39f3832fd713",
+      "id": "21138c197044fe5593cf",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -317,7 +382,22 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 77
+      "delayMs": 43,
+      "speedMbps": 6.291,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
+    },
+    {
+      "id": "39adeb361e583676ebb2",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 70
     },
     {
       "id": "1f9affe08347fe2fe906",
@@ -329,10 +409,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 76
+      "delayMs": 68
     },
     {
-      "id": "2b3ff365b3d0780fe974",
+      "id": "b06c3812860a134e6def",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -341,13 +421,13 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 38,
-      "speedMbps": 4.819,
+      "delayMs": 41,
+      "speedMbps": 6.359,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
     },
     {
-      "id": "41172f0aaae5163e0439",
+      "id": "3a70d59def1cea67ea0a",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -356,13 +436,142 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 39,
-      "speedMbps": 7.74,
+      "delayMs": 59
+    },
+    {
+      "id": "466b187ff983bb891cda",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 52
+    },
+    {
+      "id": "2f42f2126ecea9e5ebb3",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 42,
+      "speedMbps": 6.036,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
     },
     {
-      "id": "e1e3ef771ce18a2eba93",
+      "id": "29d0f6ef3221173543a9",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 60
+    },
+    {
+      "id": "514d7754ac92057d39b7",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 61
+    },
+    {
+      "id": "6efbb7187d115f774dbd",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 42,
+      "speedMbps": 6.348,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
+    },
+    {
+      "id": "eed95b3c63dcb7dafd44",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 49
+    },
+    {
+      "id": "a1151e086e2617a8f65e",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 80
+    },
+    {
+      "id": "d71293ac1f38963530f2",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 18,
+      "speedMbps": 14.369,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
+    },
+    {
+      "id": "94656b696fc593411e2a",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 17,
+      "speedMbps": 13.313,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
+    },
+    {
+      "id": "e037f21f5bbde710d8cc",
+      "type": "ss",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 59
+    },
+    {
+      "id": "48aaa876bbd26fed95d4",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -372,12 +581,12 @@
       "regionConfidence": "high",
       "alive": true,
       "delayMs": 34,
-      "speedMbps": 8.101,
+      "speedMbps": 7.646,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
     },
     {
-      "id": "d58bc6358c6886596d71",
+      "id": "d35205171390f3bbc1e5",
       "type": "ss",
       "sourceIds": [
         "au1rxx-verified"
@@ -386,8 +595,23 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 55,
-      "speedMbps": 6.19,
+      "delayMs": 32,
+      "speedMbps": 7.663,
+      "speedSampleBytes": 250000,
+      "speedSampleStatus": "ok"
+    },
+    {
+      "id": "5ae94c7bd121d58896f6",
+      "type": "trojan",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 138,
+      "speedMbps": 1.842,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
     },
@@ -401,10 +625,43 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 155,
-      "speedMbps": 1.64,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
+      "delayMs": 140
+    },
+    {
+      "id": "fbec28168cd8a1bb2c1e",
+      "type": "trojan",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "OTHER",
+      "regionMethod": "unknown",
+      "regionConfidence": "none",
+      "alive": false,
+      "reason": "other"
+    },
+    {
+      "id": "d14c650c7e0f2d560df1",
+      "type": "trojan",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 138
+    },
+    {
+      "id": "e44501e67825dda5bfff",
+      "type": "trojan",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "TW",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 181
     },
     {
       "id": "bce337eea3e16e23ba24",
@@ -416,10 +673,22 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 157
+      "delayMs": 138
     },
     {
-      "id": "bb6b1c1064e899aef545",
+      "id": "2fe9986b9e2b1396b08e",
+      "type": "trojan",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "HK",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 227
+    },
+    {
+      "id": "5976a5316d10d9957a13",
       "type": "trojan",
       "sourceIds": [
         "au1rxx-verified"
@@ -428,11 +697,23 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 155
+      "delayMs": 146
     },
     {
-      "id": "5ae94c7bd121d58896f6",
-      "type": "trojan",
+      "id": "71e2ce09cd509d32b686",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 139
+    },
+    {
+      "id": "9ebffe383c8222c09b6b",
+      "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
       ],
@@ -441,6 +722,18 @@
       "regionConfidence": "high",
       "alive": true,
       "delayMs": 156
+    },
+    {
+      "id": "7a4b64b78f6fab882f4c",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 613
     },
     {
       "id": "3baaf90d6339c5507eda",
@@ -452,10 +745,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 156
+      "delayMs": 139
     },
     {
-      "id": "bb14d36f5f68cb604ed7",
+      "id": "4ace77eb29dedbdbb857",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -464,10 +757,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 179
+      "delayMs": 157
     },
     {
-      "id": "59e2d1010cb619535dfd",
+      "id": "579e154d23cfb37654ed",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -476,10 +769,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 221
+      "delayMs": 196
     },
     {
-      "id": "8a5212f5c76c3df02b36",
+      "id": "7eceee8d72fb671c0384",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -488,7 +781,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 207
+      "delayMs": 210
     },
     {
       "id": "f998a4f7a0ff96fa947a",
@@ -500,19 +793,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 223
-    },
-    {
-      "id": "e50eac0767a83c299a7b",
-      "type": "vless",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 214
+      "delayMs": 192
     },
     {
       "id": "a350c9a648ab7cf5215e",
@@ -524,10 +805,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 227
+      "delayMs": 202
     },
     {
-      "id": "253307aa798cd2a2dd56",
+      "id": "24f3863ff495a8c75e62",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -536,10 +817,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 227
+      "delayMs": 207
     },
     {
-      "id": "c08dc8628d631d18adb0",
+      "id": "6781b17355bedeaf2d3c",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -548,31 +829,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 236
-    },
-    {
-      "id": "525ddb44b329fe0017e4",
-      "type": "vless",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 235
-    },
-    {
-      "id": "c6e99ea8f7f278399e34",
-      "type": "vless",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 233
+      "delayMs": 202
     },
     {
       "id": "f3e36412cb4f5ac93e43",
@@ -584,10 +841,166 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 240
+      "delayMs": 266
     },
     {
-      "id": "bee34efc907d1605a780",
+      "id": "ba391e9f002d081fec95",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 202
+    },
+    {
+      "id": "b8651e3b4cd4fa23df30",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "OTHER",
+      "regionMethod": "unknown",
+      "regionConfidence": "none",
+      "alive": false,
+      "reason": "timeout"
+    },
+    {
+      "id": "c676e056ca115b4122c5",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 225
+    },
+    {
+      "id": "253307aa798cd2a2dd56",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 204
+    },
+    {
+      "id": "525ddb44b329fe0017e4",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 227
+    },
+    {
+      "id": "59e2d1010cb619535dfd",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "HK",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 185
+    },
+    {
+      "id": "6f525f4949c1c1647a66",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 216
+    },
+    {
+      "id": "c92351bdefa52b2c8758",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 206
+    },
+    {
+      "id": "0a53e707e6f8429d81b4",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "HK",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 184
+    },
+    {
+      "id": "8cf83ea5d6a8e76702cc",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 208
+    },
+    {
+      "id": "6e4ca2d9650c988ad77e",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 231
+    },
+    {
+      "id": "8a5212f5c76c3df02b36",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "HK",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 179
+    },
+    {
+      "id": "3bd3b7d0a01b351e6f10",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "OTHER",
+      "regionMethod": "unknown",
+      "regionConfidence": "none",
+      "alive": false,
+      "reason": "other"
+    },
+    {
+      "id": "4873c9ae59ecf6651dd5",
       "type": "vless",
       "sourceIds": [
         "au1rxx-verified"
@@ -596,10 +1009,94 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 71,
-      "speedMbps": 3.859,
+      "delayMs": 54
+    },
+    {
+      "id": "f5f71a2dc4da439c12b7",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 81
+    },
+    {
+      "id": "5e91f03aac1b4e231f59",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 63
+    },
+    {
+      "id": "313b59bf38ba61a0f8ac",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 79
+    },
+    {
+      "id": "2862629962db41ac29bf",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 46,
+      "speedMbps": 5.704,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
+    },
+    {
+      "id": "3082f84075a74c99d928",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 57
+    },
+    {
+      "id": "057559b003d3fda8af64",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 208
+    },
+    {
+      "id": "76ed7cae2337a9c2efe7",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 52
     },
     {
       "id": "a723cc82b97b42326abb",
@@ -611,13 +1108,46 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 65,
-      "speedMbps": 3.398,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
+      "delayMs": 79
     },
     {
-      "id": "c9d05fcb9b8cff605aca",
+      "id": "5caf3446ca7599d85b31",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 69
+    },
+    {
+      "id": "c08dc8628d631d18adb0",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 221
+    },
+    {
+      "id": "dfd6509f2b4c42b3fd50",
+      "type": "vless",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "US",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 50
+    },
+    {
+      "id": "c25a347188931a31d0e7",
       "type": "vmess",
       "sourceIds": [
         "au1rxx-verified"
@@ -626,8 +1156,20 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 166,
-      "speedMbps": 1.566,
+      "delayMs": 143
+    },
+    {
+      "id": "e5c29453079ee5cd9c1d",
+      "type": "vmess",
+      "sourceIds": [
+        "au1rxx-verified"
+      ],
+      "region": "JP",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 135,
+      "speedMbps": 1.876,
       "speedSampleBytes": 250000,
       "speedSampleStatus": "ok"
     },
@@ -641,10 +1183,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 168
+      "delayMs": 156
     },
     {
-      "id": "42335163d6e3b95bb93e",
+      "id": "2ca0a885ffd0cb3a5c9e",
       "type": "vmess",
       "sourceIds": [
         "au1rxx-verified"
@@ -653,55 +1195,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 182
-    },
-    {
-      "id": "c25a347188931a31d0e7",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "67a77f35be53924f1627",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 182
-    },
-    {
-      "id": "8381985b59968c2d14c2",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "2aa142b6b54b8d9d9115",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 172
+      "delayMs": 139
     },
     {
       "id": "2a055ddb57e95590f6bb",
@@ -713,10 +1207,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 182
+      "delayMs": 138
     },
     {
-      "id": "74ffc3c3d25a880f8bea",
+      "id": "46a1c9b293433c66a2c7",
       "type": "vmess",
       "sourceIds": [
         "au1rxx-verified"
@@ -725,10 +1219,10 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 167
+      "delayMs": 145
     },
     {
-      "id": "4ae9059e9aa8017555ee",
+      "id": "67a77f35be53924f1627",
       "type": "vmess",
       "sourceIds": [
         "au1rxx-verified"
@@ -737,499 +1231,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "f7631dbabbfed8bcecb0",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "KR",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "db57c5a18e9c5b4ef7e3",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "KR",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 182
-    },
-    {
-      "id": "e5c29453079ee5cd9c1d",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 183
-    },
-    {
-      "id": "35777bf1b111e80377b5",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 226
-    },
-    {
-      "id": "a429ae492d7b55811ed0",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 221
-    },
-    {
-      "id": "84c4c6588ce7bdf84bb6",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 228
-    },
-    {
-      "id": "aa1baaaa08b702e00d1a",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 212
-    },
-    {
-      "id": "3b7cc2bbb71a64d09e28",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 215
-    },
-    {
-      "id": "854c027d01cde861fec6",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 221
-    },
-    {
-      "id": "845e40504b333c1a4861",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "KR",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 184
-    },
-    {
-      "id": "4a260a0263edffed1cae",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 212
-    },
-    {
-      "id": "8e332f23a35b7253845d",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 220
-    },
-    {
-      "id": "e450040f302cc9d15f49",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 212
-    },
-    {
-      "id": "a2f096b6c2c07bc165c2",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 221
-    },
-    {
-      "id": "5c5cbe93a2f9bd83958e",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 212
-    },
-    {
-      "id": "631db3196fabb1d39e58",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 228
-    },
-    {
-      "id": "a891ed68ed7818ddc3ed",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 230
-    },
-    {
-      "id": "aa84b6983f4df35a2765",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 222
-    },
-    {
-      "id": "fbeb4c3b54d152ac8275",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 224
-    },
-    {
-      "id": "dfb77ea362a547ac38d7",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 230
-    },
-    {
-      "id": "e508d6051febdf23e4c4",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 226
-    },
-    {
-      "id": "33e68ec405ba3d0781f1",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 230
-    },
-    {
-      "id": "0133c96a2b9c0c976393",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 230
-    },
-    {
-      "id": "16d476d1e24912daa34b",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 233
-    },
-    {
-      "id": "ca9300dd0be2273bfc0d",
-      "type": "vmess",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 228
-    },
-    {
-      "id": "a3046640bf13d99bc04b",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "JP",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 168
-    },
-    {
-      "id": "fa0c1e6425d56b84287e",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "KR",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 190
-    },
-    {
-      "id": "bff9ac672b27664e9da4",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "AU",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 222
-    },
-    {
-      "id": "0fa064f8b85d4ae3cccb",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 226
-    },
-    {
-      "id": "48c4e904262b17146433",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "HK",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 213
-    },
-    {
-      "id": "ec23c2070afea5f623c8",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 224
-    },
-    {
-      "id": "21138c197044fe5593cf",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 58,
-      "speedMbps": 4.814,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
-    },
-    {
-      "id": "106b7fec5d1989888fd8",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "MY",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 236
-    },
-    {
-      "id": "39adeb361e583676ebb2",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 65,
-      "speedMbps": 4.323,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
-    },
-    {
-      "id": "b06c3812860a134e6def",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 58,
-      "speedMbps": 4.708,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
-    },
-    {
-      "id": "a6e375c1f5dd24a161d3",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 79
-    },
-    {
-      "id": "82b1cd6c9ec7e859a6a6",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 77
-    },
-    {
-      "id": "d6bf26dfbf92b0459e7a",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 79
-    },
-    {
-      "id": "f674724c482540796be7",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 75,
-      "speedMbps": 3.772,
-      "speedSampleBytes": 250000,
-      "speedSampleStatus": "ok"
-    },
-    {
-      "id": "a1151e086e2617a8f65e",
-      "type": "ss",
-      "sourceIds": [
-        "au1rxx-verified"
-      ],
-      "region": "US",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 90
+      "delayMs": 140
     },
     {
       "id": "8d7ee4df36d42f39b0db",
@@ -1241,7 +1243,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 224
+      "delayMs": 204
     },
     {
       "id": "f1d005a02d50cfba78bc",
@@ -1253,7 +1255,7 @@
       "regionMethod": "egress",
       "regionConfidence": "high",
       "alive": true,
-      "delayMs": 227
+      "delayMs": 203
     },
     {
       "id": "2f9390c7e279f0019163",
@@ -1262,22 +1264,22 @@
         "v2nodes-sg"
       ],
       "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 225
-    },
-    {
-      "id": "f6d96885e978af7ba39c",
-      "type": "vless",
-      "sourceIds": [
-        "v2nodes-sg"
-      ],
-      "region": "SG",
       "regionMethod": "source",
       "regionConfidence": "medium",
       "alive": false,
       "reason": "other"
+    },
+    {
+      "id": "5660d69542b61c78ff4c",
+      "type": "ss",
+      "sourceIds": [
+        "v2nodes-sg"
+      ],
+      "region": "SG",
+      "regionMethod": "egress",
+      "regionConfidence": "high",
+      "alive": true,
+      "delayMs": 205
     },
     {
       "id": "b88a101a5c0a50c0573f",
@@ -1316,31 +1318,7 @@
       "reason": "other"
     },
     {
-      "id": "345bfaf9d3bffd7d7d97",
-      "type": "vmess",
-      "sourceIds": [
-        "v2nodes-sg"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 231
-    },
-    {
-      "id": "edc7146c3f1df5617f1c",
-      "type": "vmess",
-      "sourceIds": [
-        "v2nodes-sg"
-      ],
-      "region": "SG",
-      "regionMethod": "egress",
-      "regionConfidence": "high",
-      "alive": true,
-      "delayMs": 227
-    },
-    {
-      "id": "b88e79355301af9de368",
+      "id": "f6d96885e978af7ba39c",
       "type": "vless",
       "sourceIds": [
         "v2nodes-sg"
