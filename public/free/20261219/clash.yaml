@@ -1,0 +1,1475 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+etag-support: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  override-destination: true
+  sniff:
+    HTTP:
+      ports:
+        - "80"
+        - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+        - "443"
+        - "8443"
+    QUIC:
+      ports:
+        - "443"
+        - "8443"
+  skip-domain:
+    - Mijia Cloud
+    - +.push.apple.com
+dns:
+  enable: true
+  ipv6: true
+  listen: 127.0.0.1:1053
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: rule
+  fake-ip-filter:
+    - RULE-SET,private,real-ip
+    - RULE-SET,direct,real-ip
+    - DOMAIN-SUFFIX,lan,real-ip
+    - DOMAIN-SUFFIX,local,real-ip
+    - MATCH,fake-ip
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  direct-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver-policy:
+    rule-set:private:
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    rule-set:direct:
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    rule-set:proxy:
+      - https://1.1.1.1/dns-query
+      - https://dns.google/dns-query
+proxies:
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174909769
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.4.209
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2175252740
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 167.88.61.119
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2179486753
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.242.5.50
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178548167
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 79.110.53.18
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2177314665
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 176.126.194.45
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174909803
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 167.88.61.58
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178649032
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.242.5.122
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇺🇸 US | vless-2177952564
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 176.126.194.25
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178648937
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 91.219.212.162
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2175252768
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.143.66.204
+    type: ss
+    udp: true
+  - name: 🇯🇵 JP | trojan-2152772654
+    password: UX82473651
+    port: 443
+    server: logical-kodiak.otter826.click
+    skip-cert-verify: true
+    sni: logical-kodiak.otter826.click
+    type: trojan
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2174173914
+    network: raw
+    port: 11371
+    server: 136.176.200.6
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174909805
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 167.88.61.6
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178649154
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.102.31.122
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇺🇸 US | vless-2181821075
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 169.197.142.84
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇺🇸 US | vless-2183557981
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 45.43.192.34
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174909832
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 31.59.70.18
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174233210
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.63
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174233269
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 173.232.182.9
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178649343
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.64.138.146
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2174909846
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 162.251.60.31
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇺🇸 US | shadowsocks-2178649022
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 69.30.254.115
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇯🇵 JP | shadowsocks-2169787297
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 136.176.200.9
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2175441852
+    network: tcp
+    port: 1270
+    server: 136.176.200.8
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2171699225
+    network: tcp
+    port: 11371
+    server: 136.176.200.15
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2173250320
+    network: tcp
+    port: 11371
+    server: 136.176.200.6
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: none
+    name: 🇯🇵 JP | vmess-2178247229
+    network: tcp
+    port: 11371
+    server: 136.176.200.15
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - name: 🇯🇵 JP | trojan-2152930221
+    password: UX82473651
+    port: 443
+    server: 94.177.131.173
+    skip-cert-verify: false
+    sni: logical-kodiak.otter826.click
+    type: trojan
+    udp: true
+  - name: 🇯🇵 JP | vless-2170213989
+    network: tcp
+    port: 443
+    server: 85.234.83.253
+    servername: 85.234.83.253
+    skip-cert-verify: true
+    tls: true
+    type: vless
+    udp: true
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  - name: 🇯🇵 JP | trojan-2158697903
+    password: UX82473651
+    port: 443
+    server: logical-kodiak.otter826.click
+    skip-cert-verify: true
+    sni: ""
+    type: trojan
+    udp: true
+  - name: 🇯🇵 JP | trojan-2155272501
+    password: UX82473651
+    port: 443
+    server: logical-kodiak.otter826.click
+    skip-cert-verify: false
+    sni: ""
+    type: trojan
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵 JP | vless-2166444290
+    network: raw
+    port: 443
+    reality-opts:
+      public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+      short-id: 9de0781494911ff3
+    server: 103.137.215.121
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  - name: 🇯🇵 JP | trojan-2177338789
+    password: UX82473651
+    port: 443
+    server: 94.177.131.173
+    skip-cert-verify: true
+    sni: logical-kodiak.otter826.click
+    type: trojan
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2174731113
+    network: tcp
+    port: 1270
+    server: 163.8.44.8
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵 JP | vless-2176857899
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.47.148.25
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2180844265
+    network: tcp
+    port: 11371
+    server: 82.47.148.33
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2179945378
+    network: tcp
+    port: 1270
+    server: 163.8.44.17
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2174593266
+    network: tcp
+    port: 1270
+    server: 163.8.44.8
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2182709655
+    network: tcp
+    port: 11371
+    server: 82.47.148.15
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2174518161
+    network: tcp
+    port: 11371
+    server: 82.47.148.24
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇯🇵 JP | vless-2181972866
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.47.148.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2180854335
+    network: tcp
+    port: 11371
+    server: 82.47.148.33
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇯🇵 JP | vless-2181581207
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.47.148.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇯🇵 JP | shadowsocks-2170321900
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 163.8.44.9
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2175003549
+    network: tcp
+    port: 11371
+    server: 82.47.148.24
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2184830603
+    network: tcp
+    port: 11371
+    server: 82.47.148.6
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: 🇯🇵 JP | shadowsocks-2178648967
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 163.8.44.18
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇰🇷 KR | shadowsocks-2169848524
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 141.164.34.105
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵 JP | vmess-2181972904
+    network: tcp
+    port: 1270
+    server: 82.47.148.8
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: 🇰🇷 KR | shadowsocks-2175252771
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.247.233.85
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇰🇷 KR | shadowsocks-2175252826
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 141.164.37.134
+    type: ss
+    udp: true
+  - name: 🇰🇷 KR | vless-2150513212
+    network: ws
+    port: 25555
+    server: 152.69.226.63
+    type: vless
+    udp: true
+    uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  - cipher: aes-256-gcm
+    name: 🇸🇬 SG | shadowsocks-2175252705
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 164.37.216.9
+    type: ss
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2173208248
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 155.117.141.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2184066609
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 164.37.216.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2174174764
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 155.117.141.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2180859390
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 155.117.141.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2182518363
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 155.117.141.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇦🇺 AU | shadowsocks-2174909742
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 155.117.215.18
+    type: ss
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2182420427
+    network: raw
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 155.117.141.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇦🇺 AU | shadowsocks-2174909739
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 155.117.215.9
+    type: ss
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇭🇰 HK | vless-2170321898
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.247.44.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇭🇰 HK | vless-2178408779
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.247.44.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇭🇰 HK | vless-2174470764
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.247.44.16
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2179119004
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 178.83.114.25
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇭🇰 HK | vless-2175746652
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.247.44.7
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - name: 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159819
+    type: ss
+    server: 149.88.106.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2179118270
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 178.83.114.115
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - name: 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16158716
+    type: ss
+    server: 149.88.107.47
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 6a01|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.18
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇭🇰 HK | shadowsocks-2170448619
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.247.44.9
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 5013|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.90
+    type: ss
+  - name: 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260010
+    type: ss
+    server: 158.173.142.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2180859388
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 178.83.114.88
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | b8af|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.81
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | bc46|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.54
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 468f|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.45
+    type: ss
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2182236314
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 178.83.114.88
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | f92b|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.27
+    type: ss
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2149712827
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+      short-id: 52cec7b7cc6880ad
+    server: 163.128.99.186
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  - name: 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260002
+    type: ss
+    server: 158.173.142.209
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 8e6f|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.72
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 2d27|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.99
+    type: ss
+  - name: 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159641
+    type: ss
+    server: 149.88.107.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | e1f5|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.63
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇮🇹 IT | 1cc0|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.36
+    type: ss
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2179659216
+    network: tcp
+    port: 52014
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 178.83.114.52
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - cipher: aes-256-gcm
+    name: 🇲🇾 MY | shadowsocks-2170321890
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 152.233.3.33
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2149923003
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+      short-id: e148f71a25c7f167
+    server: 66.90.116.78
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2162839077
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+      short-id: 3694f3a8e358a29d
+    server: 66.90.116.135
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  - client-fingerprint: safari
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2150323701
+    network: raw
+    port: 443
+    reality-opts:
+      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+      short-id: 3694f3a8e358a29d
+    server: 66.90.116.135
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  - client-fingerprint: chrome
+    flow: xtls-rprx-vision
+    name: 🇸🇬 SG | vless-2149465326
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+      short-id: 3694f3a8e358a29d
+    server: 66.90.116.135
+    servername: www.apple.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  - name: 🇭🇰 HK | trojan-2149463363
+    password: UX82473651
+    port: 443
+    server: 185.14.47.138
+    skip-cert-verify: true
+    sni: peaceful-lamprey.otter826.click
+    type: trojan
+    udp: true
+  - name: 🇭🇰 HK | vless-2155457302
+    network: tcp
+    port: 443
+    server: 91.199.84.134
+    servername: ekb.eg
+    skip-cert-verify: true
+    tls: true
+    type: vless
+    udp: true
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+proxy-groups:
+  - name: 🚢 FREEPORT
+    type: select
+    proxies:
+      - ♻️ AUTO
+      - 🛟 FALLBACK
+      - 🇭🇰 香港
+      - 🇸🇬 新加坡
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🌍 其他地区
+      - DIRECT
+      - 🇺🇸 US | shadowsocks-2174909769
+      - 🇺🇸 US | shadowsocks-2175252740
+      - 🇺🇸 US | shadowsocks-2179486753
+      - 🇺🇸 US | shadowsocks-2178548167
+      - 🇺🇸 US | shadowsocks-2177314665
+      - 🇺🇸 US | shadowsocks-2174909803
+      - 🇺🇸 US | shadowsocks-2178649032
+      - 🇺🇸 US | vless-2177952564
+      - 🇺🇸 US | shadowsocks-2178648937
+      - 🇺🇸 US | shadowsocks-2175252768
+      - 🇯🇵 JP | trojan-2152772654
+      - 🇯🇵 JP | vmess-2174173914
+      - 🇺🇸 US | shadowsocks-2174909805
+      - 🇺🇸 US | shadowsocks-2178649154
+      - 🇺🇸 US | vless-2181821075
+      - 🇺🇸 US | vless-2183557981
+      - 🇺🇸 US | shadowsocks-2174909832
+      - 🇺🇸 US | shadowsocks-2174233210
+      - 🇺🇸 US | shadowsocks-2174233269
+      - 🇺🇸 US | shadowsocks-2178649343
+      - 🇺🇸 US | shadowsocks-2174909846
+      - 🇺🇸 US | shadowsocks-2178649022
+      - 🇯🇵 JP | shadowsocks-2169787297
+      - 🇯🇵 JP | vmess-2175441852
+      - 🇯🇵 JP | vmess-2171699225
+      - 🇯🇵 JP | vmess-2173250320
+      - 🇯🇵 JP | vmess-2178247229
+      - 🇯🇵 JP | trojan-2152930221
+      - 🇯🇵 JP | vless-2170213989
+      - 🇯🇵 JP | trojan-2158697903
+      - 🇯🇵 JP | trojan-2155272501
+      - 🇯🇵 JP | vless-2166444290
+      - 🇯🇵 JP | trojan-2177338789
+      - 🇯🇵 JP | vmess-2174731113
+      - 🇯🇵 JP | vless-2176857899
+      - 🇯🇵 JP | vmess-2180844265
+      - 🇯🇵 JP | vmess-2179945378
+      - 🇯🇵 JP | vmess-2174593266
+      - 🇯🇵 JP | vmess-2182709655
+      - 🇯🇵 JP | vmess-2174518161
+      - 🇯🇵 JP | vless-2181972866
+      - 🇯🇵 JP | vmess-2180854335
+      - 🇯🇵 JP | vless-2181581207
+      - 🇯🇵 JP | shadowsocks-2170321900
+      - 🇯🇵 JP | vmess-2175003549
+      - 🇯🇵 JP | vmess-2184830603
+      - 🇯🇵 JP | shadowsocks-2178648967
+      - 🇰🇷 KR | shadowsocks-2169848524
+      - 🇯🇵 JP | vmess-2181972904
+      - 🇰🇷 KR | shadowsocks-2175252771
+      - 🇰🇷 KR | shadowsocks-2175252826
+      - 🇰🇷 KR | vless-2150513212
+      - 🇸🇬 SG | shadowsocks-2175252705
+      - 🇸🇬 SG | vless-2173208248
+      - 🇸🇬 SG | vless-2184066609
+      - 🇸🇬 SG | vless-2174174764
+      - 🇸🇬 SG | vless-2180859390
+      - 🇸🇬 SG | vless-2182518363
+      - 🇦🇺 AU | shadowsocks-2174909742
+      - 🇸🇬 SG | vless-2182420427
+      - 🇦🇺 AU | shadowsocks-2174909739
+      - 🇭🇰 HK | vless-2170321898
+      - 🇭🇰 HK | vless-2178408779
+      - 🇭🇰 HK | vless-2174470764
+      - 🇸🇬 SG | vless-2179119004
+      - 🇭🇰 HK | vless-2175746652
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159819
+      - 🇸🇬 SG | vless-2179118270
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16158716
+      - 🇮🇹 IT | 6a01|puddincat07@Telegram
+      - 🇭🇰 HK | shadowsocks-2170448619
+      - 🇮🇹 IT | 5013|puddincat07@Telegram
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260010
+      - 🇸🇬 SG | vless-2180859388
+      - 🇮🇹 IT | b8af|puddincat07@Telegram
+      - 🇮🇹 IT | bc46|puddincat07@Telegram
+      - 🇮🇹 IT | 468f|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2182236314
+      - 🇮🇹 IT | f92b|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2149712827
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260002
+      - 🇮🇹 IT | 8e6f|puddincat07@Telegram
+      - 🇮🇹 IT | 2d27|puddincat07@Telegram
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159641
+      - 🇮🇹 IT | e1f5|puddincat07@Telegram
+      - 🇮🇹 IT | 1cc0|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2179659216
+      - 🇲🇾 MY | shadowsocks-2170321890
+      - 🇸🇬 SG | vless-2149923003
+      - 🇸🇬 SG | vless-2162839077
+      - 🇸🇬 SG | vless-2150323701
+      - 🇸🇬 SG | vless-2149465326
+      - 🇭🇰 HK | trojan-2149463363
+      - 🇭🇰 HK | vless-2155457302
+  - name: ♻️ AUTO
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies: &a1
+      - 🇺🇸 US | shadowsocks-2174909769
+      - 🇺🇸 US | shadowsocks-2175252740
+      - 🇺🇸 US | shadowsocks-2179486753
+      - 🇺🇸 US | shadowsocks-2178548167
+      - 🇺🇸 US | shadowsocks-2177314665
+      - 🇺🇸 US | shadowsocks-2174909803
+      - 🇺🇸 US | shadowsocks-2178649032
+      - 🇺🇸 US | vless-2177952564
+      - 🇺🇸 US | shadowsocks-2178648937
+      - 🇺🇸 US | shadowsocks-2175252768
+      - 🇯🇵 JP | trojan-2152772654
+      - 🇯🇵 JP | vmess-2174173914
+      - 🇺🇸 US | shadowsocks-2174909805
+      - 🇺🇸 US | shadowsocks-2178649154
+      - 🇺🇸 US | vless-2181821075
+      - 🇺🇸 US | vless-2183557981
+      - 🇺🇸 US | shadowsocks-2174909832
+      - 🇺🇸 US | shadowsocks-2174233210
+      - 🇺🇸 US | shadowsocks-2174233269
+      - 🇺🇸 US | shadowsocks-2178649343
+      - 🇺🇸 US | shadowsocks-2174909846
+      - 🇺🇸 US | shadowsocks-2178649022
+      - 🇯🇵 JP | shadowsocks-2169787297
+      - 🇯🇵 JP | vmess-2175441852
+      - 🇯🇵 JP | vmess-2171699225
+      - 🇯🇵 JP | vmess-2173250320
+      - 🇯🇵 JP | vmess-2178247229
+      - 🇯🇵 JP | trojan-2152930221
+      - 🇯🇵 JP | vless-2170213989
+      - 🇯🇵 JP | trojan-2158697903
+      - 🇯🇵 JP | trojan-2155272501
+      - 🇯🇵 JP | vless-2166444290
+      - 🇯🇵 JP | trojan-2177338789
+      - 🇯🇵 JP | vmess-2174731113
+      - 🇯🇵 JP | vless-2176857899
+      - 🇯🇵 JP | vmess-2180844265
+      - 🇯🇵 JP | vmess-2179945378
+      - 🇯🇵 JP | vmess-2174593266
+      - 🇯🇵 JP | vmess-2182709655
+      - 🇯🇵 JP | vmess-2174518161
+      - 🇯🇵 JP | vless-2181972866
+      - 🇯🇵 JP | vmess-2180854335
+      - 🇯🇵 JP | vless-2181581207
+      - 🇯🇵 JP | shadowsocks-2170321900
+      - 🇯🇵 JP | vmess-2175003549
+      - 🇯🇵 JP | vmess-2184830603
+      - 🇯🇵 JP | shadowsocks-2178648967
+      - 🇰🇷 KR | shadowsocks-2169848524
+      - 🇯🇵 JP | vmess-2181972904
+      - 🇰🇷 KR | shadowsocks-2175252771
+      - 🇰🇷 KR | shadowsocks-2175252826
+      - 🇰🇷 KR | vless-2150513212
+      - 🇸🇬 SG | shadowsocks-2175252705
+      - 🇸🇬 SG | vless-2173208248
+      - 🇸🇬 SG | vless-2184066609
+      - 🇸🇬 SG | vless-2174174764
+      - 🇸🇬 SG | vless-2180859390
+      - 🇸🇬 SG | vless-2182518363
+      - 🇦🇺 AU | shadowsocks-2174909742
+      - 🇸🇬 SG | vless-2182420427
+      - 🇦🇺 AU | shadowsocks-2174909739
+      - 🇭🇰 HK | vless-2170321898
+      - 🇭🇰 HK | vless-2178408779
+      - 🇭🇰 HK | vless-2174470764
+      - 🇸🇬 SG | vless-2179119004
+      - 🇭🇰 HK | vless-2175746652
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159819
+      - 🇸🇬 SG | vless-2179118270
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16158716
+      - 🇮🇹 IT | 6a01|puddincat07@Telegram
+      - 🇭🇰 HK | shadowsocks-2170448619
+      - 🇮🇹 IT | 5013|puddincat07@Telegram
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260010
+      - 🇸🇬 SG | vless-2180859388
+      - 🇮🇹 IT | b8af|puddincat07@Telegram
+      - 🇮🇹 IT | bc46|puddincat07@Telegram
+      - 🇮🇹 IT | 468f|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2182236314
+      - 🇮🇹 IT | f92b|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2149712827
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260002
+      - 🇮🇹 IT | 8e6f|puddincat07@Telegram
+      - 🇮🇹 IT | 2d27|puddincat07@Telegram
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159641
+      - 🇮🇹 IT | e1f5|puddincat07@Telegram
+      - 🇮🇹 IT | 1cc0|puddincat07@Telegram
+      - 🇸🇬 SG | vless-2179659216
+      - 🇲🇾 MY | shadowsocks-2170321890
+      - 🇸🇬 SG | vless-2149923003
+      - 🇸🇬 SG | vless-2162839077
+      - 🇸🇬 SG | vless-2150323701
+      - 🇸🇬 SG | vless-2149465326
+      - 🇭🇰 HK | trojan-2149463363
+      - 🇭🇰 HK | vless-2155457302
+  - name: 🛟 FALLBACK
+    type: fallback
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    proxies: *a1
+  - name: 🇭🇰 香港
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies:
+      - 🇭🇰 HK | vless-2170321898
+      - 🇭🇰 HK | vless-2178408779
+      - 🇭🇰 HK | vless-2174470764
+      - 🇭🇰 HK | vless-2175746652
+      - 🇭🇰 HK | shadowsocks-2170448619
+      - 🇭🇰 HK | trojan-2149463363
+      - 🇭🇰 HK | vless-2155457302
+  - name: 🇸🇬 新加坡
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies:
+      - 🇸🇬 SG | shadowsocks-2175252705
+      - 🇸🇬 SG | vless-2173208248
+      - 🇸🇬 SG | vless-2184066609
+      - 🇸🇬 SG | vless-2174174764
+      - 🇸🇬 SG | vless-2180859390
+      - 🇸🇬 SG | vless-2182518363
+      - 🇸🇬 SG | vless-2182420427
+      - 🇸🇬 SG | vless-2179119004
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159819
+      - 🇸🇬 SG | vless-2179118270
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16158716
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260010
+      - 🇸🇬 SG | vless-2180859388
+      - 🇸🇬 SG | vless-2182236314
+      - 🇸🇬 SG | vless-2149712827
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16260002
+      - 🇸🇬 SG | [www.v2nodes.com] Outline VPN-SG-16159641
+      - 🇸🇬 SG | vless-2179659216
+      - 🇸🇬 SG | vless-2149923003
+      - 🇸🇬 SG | vless-2162839077
+      - 🇸🇬 SG | vless-2150323701
+      - 🇸🇬 SG | vless-2149465326
+  - name: 🇯🇵 日本
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies:
+      - 🇯🇵 JP | trojan-2152772654
+      - 🇯🇵 JP | vmess-2174173914
+      - 🇯🇵 JP | shadowsocks-2169787297
+      - 🇯🇵 JP | vmess-2175441852
+      - 🇯🇵 JP | vmess-2171699225
+      - 🇯🇵 JP | vmess-2173250320
+      - 🇯🇵 JP | vmess-2178247229
+      - 🇯🇵 JP | trojan-2152930221
+      - 🇯🇵 JP | vless-2170213989
+      - 🇯🇵 JP | trojan-2158697903
+      - 🇯🇵 JP | trojan-2155272501
+      - 🇯🇵 JP | vless-2166444290
+      - 🇯🇵 JP | trojan-2177338789
+      - 🇯🇵 JP | vmess-2174731113
+      - 🇯🇵 JP | vless-2176857899
+      - 🇯🇵 JP | vmess-2180844265
+      - 🇯🇵 JP | vmess-2179945378
+      - 🇯🇵 JP | vmess-2174593266
+      - 🇯🇵 JP | vmess-2182709655
+      - 🇯🇵 JP | vmess-2174518161
+      - 🇯🇵 JP | vless-2181972866
+      - 🇯🇵 JP | vmess-2180854335
+      - 🇯🇵 JP | vless-2181581207
+      - 🇯🇵 JP | shadowsocks-2170321900
+      - 🇯🇵 JP | vmess-2175003549
+      - 🇯🇵 JP | vmess-2184830603
+      - 🇯🇵 JP | shadowsocks-2178648967
+      - 🇯🇵 JP | vmess-2181972904
+  - name: 🇺🇸 美国
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies:
+      - 🇺🇸 US | shadowsocks-2174909769
+      - 🇺🇸 US | shadowsocks-2175252740
+      - 🇺🇸 US | shadowsocks-2179486753
+      - 🇺🇸 US | shadowsocks-2178548167
+      - 🇺🇸 US | shadowsocks-2177314665
+      - 🇺🇸 US | shadowsocks-2174909803
+      - 🇺🇸 US | shadowsocks-2178649032
+      - 🇺🇸 US | vless-2177952564
+      - 🇺🇸 US | shadowsocks-2178648937
+      - 🇺🇸 US | shadowsocks-2175252768
+      - 🇺🇸 US | shadowsocks-2174909805
+      - 🇺🇸 US | shadowsocks-2178649154
+      - 🇺🇸 US | vless-2181821075
+      - 🇺🇸 US | vless-2183557981
+      - 🇺🇸 US | shadowsocks-2174909832
+      - 🇺🇸 US | shadowsocks-2174233210
+      - 🇺🇸 US | shadowsocks-2174233269
+      - 🇺🇸 US | shadowsocks-2178649343
+      - 🇺🇸 US | shadowsocks-2174909846
+      - 🇺🇸 US | shadowsocks-2178649022
+  - name: 🌍 其他地区
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    timeout: 5000
+    expected-status: 204
+    lazy: true
+    max-failed-times: 2
+    tolerance: 100
+    proxies:
+      - 🇰🇷 KR | shadowsocks-2169848524
+      - 🇰🇷 KR | shadowsocks-2175252771
+      - 🇰🇷 KR | shadowsocks-2175252826
+      - 🇰🇷 KR | vless-2150513212
+      - 🇦🇺 AU | shadowsocks-2174909742
+      - 🇦🇺 AU | shadowsocks-2174909739
+      - 🇮🇹 IT | 6a01|puddincat07@Telegram
+      - 🇮🇹 IT | 5013|puddincat07@Telegram
+      - 🇮🇹 IT | b8af|puddincat07@Telegram
+      - 🇮🇹 IT | bc46|puddincat07@Telegram
+      - 🇮🇹 IT | 468f|puddincat07@Telegram
+      - 🇮🇹 IT | f92b|puddincat07@Telegram
+      - 🇮🇹 IT | 8e6f|puddincat07@Telegram
+      - 🇮🇹 IT | 2d27|puddincat07@Telegram
+      - 🇮🇹 IT | e1f5|puddincat07@Telegram
+      - 🇮🇹 IT | 1cc0|puddincat07@Telegram
+      - 🇲🇾 MY | shadowsocks-2170321890
+  - name: 💬 TELEGRAM
+    type: select
+    proxies:
+      - 🚢 FREEPORT
+      - 🇸🇬 新加坡
+      - 🇭🇰 香港
+      - 🇺🇸 美国
+      - ♻️ AUTO
+      - DIRECT
+  - name: 🛡️ ADS
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+rule-providers:
+  applications:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/applications.txt
+    path: ./ruleset/applications.yaml
+    interval: 86400
+    size-limit: 10000000
+  private:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt
+    path: ./ruleset/private.yaml
+    interval: 86400
+    size-limit: 10000000
+  reject:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/reject.txt
+    path: ./ruleset/reject.yaml
+    interval: 86400
+    size-limit: 10000000
+  icloud:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/icloud.txt
+    path: ./ruleset/icloud.yaml
+    interval: 86400
+    size-limit: 10000000
+  apple:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/apple.txt
+    path: ./ruleset/apple.yaml
+    interval: 86400
+    size-limit: 10000000
+  google:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/google.txt
+    path: ./ruleset/google.yaml
+    interval: 86400
+    size-limit: 10000000
+  proxy:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/proxy.txt
+    path: ./ruleset/proxy.yaml
+    interval: 86400
+    size-limit: 10000000
+  direct:
+    type: http
+    behavior: domain
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt
+    path: ./ruleset/direct.yaml
+    interval: 86400
+    size-limit: 10000000
+  lancidr:
+    type: http
+    behavior: ipcidr
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/lancidr.txt
+    path: ./ruleset/lancidr.yaml
+    interval: 86400
+    size-limit: 10000000
+  cncidr:
+    type: http
+    behavior: ipcidr
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt
+    path: ./ruleset/cncidr.yaml
+    interval: 86400
+    size-limit: 10000000
+  telegramcidr:
+    type: http
+    behavior: ipcidr
+    format: yaml
+    url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/telegramcidr.txt
+    path: ./ruleset/telegramcidr.yaml
+    interval: 86400
+    size-limit: 10000000
+rules:
+  - RULE-SET,applications,DIRECT
+  - RULE-SET,private,DIRECT
+  - RULE-SET,reject,🛡️ ADS
+  - RULE-SET,icloud,DIRECT
+  - RULE-SET,apple,DIRECT
+  - RULE-SET,google,🚢 FREEPORT
+  - RULE-SET,proxy,🚢 FREEPORT
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,lancidr,DIRECT,no-resolve
+  - RULE-SET,cncidr,DIRECT,no-resolve
+  - RULE-SET,telegramcidr,💬 TELEGRAM,no-resolve
+  - MATCH,🚢 FREEPORT
